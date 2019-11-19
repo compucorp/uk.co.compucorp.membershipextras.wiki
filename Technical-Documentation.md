@@ -1,1 +1,1 @@
-* [ERD Model](ERD Model)
+* [ERD Model](ERD-Model)
