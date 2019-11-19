@@ -1,1 +1,1 @@
-* [Technical Documentation](tech-docs)
+* [Technical Documentation](Technical-Documentation)
